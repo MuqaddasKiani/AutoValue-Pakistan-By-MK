@@ -1,0 +1,524 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AutoValue Pakistan _By MK</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #07130f;
+    color: #f5f5ef;
+}
+
+:root {
+    --green: #123d2b;
+    --light-green: #2b8055;
+    --gold: #d5b46a;
+    --cream: #f4f0e5;
+}
+
+header {
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(5, 18, 13, .96);
+    border-bottom: 1px solid rgba(213,180,106,.2);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    color: var(--gold);
+    letter-spacing: .5px;
+}
+
+.logo span {
+    display: block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 10px;
+    letter-spacing: 5px;
+    color: #dce7db;
+    margin-top: 3px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #e7e9e2;
+    text-decoration: none;
+    font-size: 13px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 590px;
+    display: flex;
+    align-items: center;
+    padding: 65px 7%;
+    gap: 35px;
+    background:
+    linear-gradient(90deg, rgba(4,17,11,.98) 0%,
+    rgba(4,17,11,.84) 42%, rgba(4,17,11,.15) 100%),
+    url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1800&q=90");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.eyebrow {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 11px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(43px, 6vw, 70px);
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero p {
+    color: #d4ddd5;
+    font-size: 14px;
+    line-height: 2;
+    max-width: 470px;
+    margin-bottom: 32px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 29px;
+    background: var(--gold);
+    color: #101a12;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 13px;
+    border-radius: 4px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* FEATURES */
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 50px 7%;
+}
+
+.feature {
+    text-align: center;
+    padding: 27px 15px;
+    border: 1px solid rgba(213,180,106,.2);
+    background: #0c2117;
+    border-radius: 8px;
+    transition: .3s;
+}
+
+.feature:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+}
+
+.feature h3 {
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    margin-bottom: 9px;
+}
+
+.feature p {
+    color: #b8c5b9;
+    font-size: 12px;
+}
+
+/* ESTIMATOR */
+
+.estimator {
+    padding: 65px 20px 85px;
+    background: var(--cream);
+    color: #17251c;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-title small {
+    color: #8c6e34;
+    letter-spacing: 4px;
+    font-size: 11px;
+}
+
+.section-title h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    color: #153b28;
+    margin: 12px 0;
+}
+
+.section-title p {
+    color: #667168;
+    font-size: 13px;
+}
+
+.form-card {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    padding: 38px;
+    border-radius: 12px;
+    box-shadow: 0 15px 45px rgba(0,0,0,.09);
+    border-top: 4px solid var(--gold);
+}
+
+.form-card h3 {
+    text-align: center;
+    color: #153b28;
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin: 17px 0 8px;
+    color: #304738;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+input, select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d9e0d9;
+    border-radius: 6px;
+    background: #fafcf9;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #327b52;
+}
+
+button {
+    width: 100%;
+    margin-top: 27px;
+    padding: 16px;
+    background: #17452f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-family: inherit;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    background: #286d48;
+}
+
+button:disabled {
+    opacity: .6;
+    cursor: wait;
+}
+
+#result {
+    display: none;
+    text-align: center;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 8px;
+    background: #eaf4eb;
+    border: 1px solid #c6dfca;
+}
+
+#result h3 {
+    color: #1d603b;
+    margin-bottom: 12px;
+}
+
+#price {
+    color: #17452f;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+#message {
+    color: #b42318;
+    text-align: center;
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #030c08;
+    padding: 35px 15px;
+    text-align: center;
+    color: #aab8ad;
+    font-size: 12px;
+    line-height: 2;
+}
+
+footer strong {
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 18px;
+    }
+
+    .hero {
+        min-height: 530px;
+        background-position: 60% center;
+        padding: 55px 7%;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .form-card {
+        padding: 23px;
+    }
+
+    .section-title h2 {
+        font-size: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        AutoValue Pakistan
+        <span>_ B Y  M K _</span>
+    </div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#features">Why Us</a>
+        <a href="#estimator">Estimate Price</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <div class="eyebrow">THE ART OF SMART VALUATION</div>
+
+        <h1>
+            Your Car.<br>
+            Your Value.<br>
+            <span>Our Intelligence.</span>
+        </h1>
+
+        <p>
+            Discover the estimated value of your vehicle with
+            the power of Machine Learning. Smart, simple and
+            designed for Pakistan's automobile market.
+        </p>
+
+        <a href="#estimator" class="btn">
+            DISCOVER YOUR CAR'S VALUE →
+        </a>
+    </div>
+</section>
+
+<section class="features" id="features">
+
+    <div class="feature">
+        <h3>01. Smart Prediction</h3>
+        <p>Machine Learning powered price estimation.</p>
+    </div>
+
+    <div class="feature">
+        <h3>02. Quick Results</h3>
+        <p>Get an estimated price in just a few seconds.</p>
+    </div>
+
+    <div class="feature">
+        <h3>03. Made for Pakistan</h3>
+        <p>Price estimates displayed in Pakistani Rupees.</p>
+    </div>
+
+</section>
+
+<section class="estimator" id="estimator">
+
+    <div class="section-title">
+        <small>PRECISION MEETS INTELLIGENCE</small>
+        <h2>Discover Your Car's Value</h2>
+        <p>Provide your vehicle details to receive an estimated price.</p>
+    </div>
+
+    <div class="form-card">
+
+        <h3>Vehicle Information</h3>
+
+        <form id="carForm">
+
+            <label for="model_name">Car Model</label>
+            <select id="model_name" required>
+                <option value="">Select your car</option>
+                <option value="Alto">Suzuki Alto</option>
+                <option value="Mehran VXR">Suzuki Mehran VXR</option>
+                <option value="Cultus VXR">Suzuki Cultus VXR</option>
+                <option value="City IVTEC">Honda City IVTEC</option>
+                <option value="Civic">Honda Civic</option>
+                <option value="Corolla GLI">Toyota Corolla GLI</option>
+            </select>
+
+            <label for="year">Manufacturing Year</label>
+            <input type="number" id="year" min="2005" max="2018"
+                placeholder="e.g. 2015" required>
+
+            <label for="km_driven">Kilometers Driven</label>
+            <input type="number" id="km_driven" min="1" max="300000"
+                placeholder="e.g. 80000" required>
+
+            <label for="fuel">Fuel Type</label>
+            <select id="fuel" required>
+                <option value="">Select fuel type</option>
+                <option value="Petrol">Petrol</option>
+                <option value="CNG">CNG</option>
+            </select>
+
+            <button type="submit" id="submitBtn">
+                CALCULATE MY CAR'S VALUE
+            </button>
+
+        </form>
+
+        <div id="result">
+            <h3>Your Estimated Price</h3>
+            <p id="price"></p>
+            <p>Estimated value in Pakistani Rupees</p>
+        </div>
+
+        <p id="message"></p>
+
+    </div>
+</section>
+
+<footer>
+    <strong>AutoValue Pakistan</strong>
+    <p>_ BY MK _</p>
+    <p>Machine Learning Lab Project | Multiple Linear Regression</p>
+    <p>© 2026 AutoValue Pakistan. All rights reserved.</p>
+</footer>
+
+<script>
+const form = document.getElementById("carForm");
+
+form.addEventListener("submit", async function(event) {
+    event.preventDefault();
+
+    const result = document.getElementById("result");
+    const message = document.getElementById("message");
+    const price = document.getElementById("price");
+    const button = document.getElementById("submitBtn");
+
+    result.style.display = "none";
+    message.textContent = "";
+    button.disabled = true;
+    button.textContent = "CALCULATING...";
+
+    const carData = {
+        model_name: document.getElementById("model_name").value,
+        year: Number(document.getElementById("year").value),
+        km_driven: Number(document.getElementById("km_driven").value),
+        fuel: document.getElementById("fuel").value
+    };
+
+    try {
+        const response = await fetch(
+            "http://127.0.0.1:8000/predict",
+            {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify(carData)
+            }
+        );
+
+        const data = await response.json();
+
+        if (!response.ok || data.error) {
+            throw new Error(data.detail || data.error || "Prediction failed");
+        }
+
+        price.textContent =
+            "PKR " + Number(data.estimated_price_lakh).toFixed(2) + " Lakh";
+
+        result.style.display = "block";
+
+    } catch (error) {
+        message.textContent =
+            "Could not connect to the prediction server. Please check that the backend is running.";
+    }
+
+    button.disabled = false;
+    button.textContent = "CALCULATE MY CAR'S VALUE";
+});
+</script>
+
+</body>
+</html>
